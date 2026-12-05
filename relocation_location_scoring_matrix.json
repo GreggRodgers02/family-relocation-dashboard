@@ -7133,6 +7133,85 @@
     },
     {
       "rank": 73,
+      "area": "Mountain's Edge (SW Las Vegas)",
+      "state": "Nevada",
+      "state_abbr": "NV",
+      "metro": "las_vegas",
+      "coords": [
+        36.01,
+        -115.27
+      ],
+      "tier": "Tier 2 - Strong Trade-Off",
+      "strategic_label": "Affordable southwest master plan - big parks, ~15 min to Bishop Gorman and the Raiders HQ area",
+      "scores": {
+        "ai_tech_pm_market": 6.0,
+        "school_quality": 6.0,
+        "school_good_enough": 7.0,
+        "safety": 5.8,
+        "housing_affordability_2041": 8.5,
+        "rental_feasibility_2028": 7.0,
+        "state_tax_burden": 10.0,
+        "aacsb_university_proximity": 7.5,
+        "robotics_fitness_startup_fit": 6.5,
+        "hs_football_culture": 8.5,
+        "private_school_access": 8.5,
+        "sports_tech_ecosystem": 8.0
+      },
+      "budget_check": {
+        "price_2026": 447000,
+        "price_source": "$445K-$448K median (249 closings, 12 months to Aug-Sep 2026)",
+        "proj_2041": 647389,
+        "property_tax_effective_pct": 0.55,
+        "property_tax_source": "Clark County ~0.5-0.6% effective (estimate)",
+        "insurance_state_avg_annual": 1744,
+        "budget_2041_planned": 922500,
+        "budget_2041_no_stepup": 709234,
+        "budget_2041_ai_leader": 1171779,
+        "headroom_planned": 275110,
+        "headroom_no_stepup": 61845,
+        "verdict": "fits planned path"
+      },
+      "private_school_option": {
+        "considered": true,
+        "basis": "Contingent on income at time of enrollment",
+        "search_radius_miles": 20,
+        "in_radius_options": [
+          {
+            "name": "Bishop Gorman High School",
+            "location": "5959 S Hualapai Way, Las Vegas",
+            "grades": "9-12",
+            "approx_distance_mi": 8,
+            "annual_tuition_usd": 20000,
+            "verified": false
+          }
+        ],
+        "out_of_radius_options": [],
+        "assessment": "Bishop Gorman (private Catholic, national football power, ~$20K+/yr, selective) anchors private options in the southwest valley; Faith Lutheran and The Meadows School are also nearby.",
+        "verified": false
+      },
+      "notes": "Master-planned southwest-valley community built around Exploration Peak Park, ~15 minutes from Bishop Gorman and close to the Raiders' Allegiant Stadium corridor. Public high schools include Desert Oasis and Sierra Vista; charters such as Pinecrest and Coral Academy are nearby. Homes run ~$445K-$448K, projecting to ~$647K by 2041 - ~$275K under a ~$922K planned-path budget. 3BR rents run ~$2,300-$2,500. Nevada has no state income tax. Kendra Scott: Downtown Summerlin; Las Vegas - Fashion Show. Safety uses the Las Vegas Metro PD jurisdiction-wide rate (430 violent per 100K), which overstates these suburbs.",
+      "risks": [
+        "Clark County public schools are uneven - plan on a charter or private",
+        "Summer heat and water constraints"
+      ],
+      "weighted_total_out_of_100": 75.44,
+      "weighted_total_private_scenario": 77.24,
+      "weighted_total_career_max_scenario": 73.69,
+      "sources": [
+        "https://www.nevadarealestategroup.com/blog/mountains-edge-southwest-las-vegas-master-plan-buyers-guide-2026/",
+        "https://www.niche.com/k12/search/best-public-high-schools/c/clark-county-nv/"
+      ],
+      "safety_check": {
+        "violent_per_100k": 430,
+        "property_per_100k": 2623,
+        "data_year": 2024,
+        "basis": "proxy",
+        "note": "Las Vegas Metropolitan Police Department jurisdiction-wide figure (city + unincorporated Clark County) - overstates master-planned suburbs",
+        "source": "https://www.opencrime.us/data/city-index.json"
+      }
+    },
+    {
+      "rank": 74,
       "area": "Austin (City Proper)",
       "state": "Texas",
       "state_abbr": "TX",
@@ -7240,7 +7319,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 75,
       "area": "Chesapeake / Virginia Beach (Hampton Roads)",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -7315,7 +7394,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 76,
       "area": "Roanoke (Roanoke County)",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -7389,7 +7468,7 @@
       }
     },
     {
-      "rank": 76,
+      "rank": 77,
       "area": "Chesterfield / Wildwood",
       "state": "Missouri",
       "state_abbr": "MO",
@@ -7460,7 +7539,7 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 78,
       "area": "FishHawk Ranch (Lithia)",
       "state": "Florida",
       "state_abbr": "FL",
@@ -7531,7 +7610,7 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 79,
       "area": "Waukee",
       "state": "Iowa",
       "state_abbr": "IA",
@@ -7616,7 +7695,7 @@
       }
     },
     {
-      "rank": 79,
+      "rank": 80,
       "area": "Greensboro (City)",
       "state": "North Carolina",
       "state_abbr": "NC",
@@ -7689,7 +7768,7 @@
       }
     },
     {
-      "rank": 80,
+      "rank": 81,
       "area": "Gretna",
       "state": "Nebraska",
       "state_abbr": "NE",
@@ -7760,7 +7839,88 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 82,
+      "area": "Rhodes Ranch / Spring Valley",
+      "state": "Nevada",
+      "state_abbr": "NV",
+      "metro": "las_vegas",
+      "coords": [
+        36.06,
+        -115.3
+      ],
+      "tier": "Tier 3 - Watch List",
+      "strategic_label": "Guard-gated golf community and established Spring Valley - ~5 min to Bishop Gorman",
+      "scores": {
+        "ai_tech_pm_market": 6.0,
+        "school_quality": 5.5,
+        "school_good_enough": 6.25,
+        "safety": 5.8,
+        "housing_affordability_2041": 8.5,
+        "rental_feasibility_2028": 7.0,
+        "state_tax_burden": 10.0,
+        "aacsb_university_proximity": 7.5,
+        "robotics_fitness_startup_fit": 6.5,
+        "hs_football_culture": 9.0,
+        "private_school_access": 9.0,
+        "sports_tech_ecosystem": 8.0
+      },
+      "budget_check": {
+        "price_2026": 480000,
+        "price_source": "Rhodes Ranch $450K (all types, Redfin Oct 2026) to $514K (single-family); Spring Valley ~$489K-$522K",
+        "proj_2041": 695183,
+        "property_tax_effective_pct": 0.55,
+        "property_tax_source": "Clark County ~0.5-0.6% effective (estimate)",
+        "insurance_state_avg_annual": 1744,
+        "budget_2041_planned": 922500,
+        "budget_2041_no_stepup": 709234,
+        "budget_2041_ai_leader": 1171779,
+        "headroom_planned": 227316,
+        "headroom_no_stepup": 14051,
+        "verdict": "fits planned path"
+      },
+      "private_school_option": {
+        "considered": true,
+        "basis": "Contingent on income at time of enrollment",
+        "search_radius_miles": 20,
+        "in_radius_options": [
+          {
+            "name": "Bishop Gorman High School",
+            "location": "5959 S Hualapai Way, Las Vegas",
+            "grades": "9-12",
+            "approx_distance_mi": 3,
+            "annual_tuition_usd": 20000,
+            "verified": false
+          }
+        ],
+        "out_of_radius_options": [],
+        "assessment": "Bishop Gorman (private Catholic, national football power, ~$20K+/yr, selective) anchors private options in the southwest valley; Faith Lutheran and The Meadows School are also nearby.",
+        "verified": false
+      },
+      "notes": "Guard-gated Rhodes Ranch golf community and the surrounding Spring Valley neighborhoods, ~5 minutes from Bishop Gorman and ~15 minutes from the Strip. Public schools are mixed (Durango and Sierra Vista high schools), so many families use charters or private schools. Homes run ~$450K-$520K (working figure $480K), projecting to ~$695K by 2041 - ~$227K under a ~$922K planned-path budget. 3BR rents run ~$2,300-$2,500. Nevada has no state income tax. Kendra Scott: Downtown Summerlin; Las Vegas - Fashion Show. Safety uses the Las Vegas Metro PD jurisdiction-wide rate (430 violent per 100K), which overstates these suburbs.",
+      "risks": [
+        "Public schools are weak to mixed - budget for charter or private",
+        "HOA fees in gated sections",
+        "Summer heat and water constraints"
+      ],
+      "weighted_total_out_of_100": 74.64,
+      "weighted_total_private_scenario": 77.94,
+      "weighted_total_career_max_scenario": 72.89,
+      "sources": [
+        "https://www.redfin.com/neighborhood/108367/NV/Spring-Valley/Rhodes-Ranch",
+        "https://www.nevadarealestategroup.com/blog/rhodes-ranch-las-vegas-guard-gated-golf-buyers-guide-2026/",
+        "https://www.nevadarealestategroup.com/blog/top-10-reasons-to-live-in-spring-valley-las-vegas-2026/"
+      ],
+      "safety_check": {
+        "violent_per_100k": 430,
+        "property_per_100k": 2623,
+        "data_year": 2024,
+        "basis": "proxy",
+        "note": "Las Vegas Metropolitan Police Department jurisdiction-wide figure (city + unincorporated Clark County) - overstates master-planned suburbs",
+        "source": "https://www.opencrime.us/data/city-index.json"
+      }
+    },
+    {
+      "rank": 83,
       "area": "Overland Park (Blue Valley)",
       "state": "Kansas",
       "state_abbr": "KS",
@@ -7854,7 +8014,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 84,
       "area": "Glen Allen / Midlothian",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -7960,7 +8120,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 85,
       "area": "Palm Harbor / East Lake",
       "state": "Florida",
       "state_abbr": "FL",
@@ -8031,7 +8191,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 86,
       "area": "East Cobb (Marietta)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -8103,7 +8263,7 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 87,
       "area": "Suwanee / Peachtree Corners",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -8212,7 +8372,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 88,
       "area": "South Jordan / Herriman",
       "state": "Utah",
       "state_abbr": "UT",
@@ -8285,7 +8445,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 89,
       "area": "Auburn / Opelika",
       "state": "Alabama",
       "state_abbr": "AL",
@@ -8386,7 +8546,7 @@
       }
     },
     {
-      "rank": 88,
+      "rank": 90,
       "area": "Alpharetta / Johns Creek",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -8498,7 +8658,7 @@
       }
     },
     {
-      "rank": 89,
+      "rank": 91,
       "area": "Madison",
       "state": "Mississippi",
       "state_abbr": "MS",
@@ -8570,7 +8730,7 @@
       }
     },
     {
-      "rank": 90,
+      "rank": 92,
       "area": "Cumming (Forsyth County)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -8644,7 +8804,7 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 93,
       "area": "Stone Oak (North San Antonio)",
       "state": "Texas",
       "state_abbr": "TX",
@@ -8735,7 +8895,7 @@
       }
     },
     {
-      "rank": 92,
+      "rank": 94,
       "area": "Henderson",
       "state": "Nevada",
       "state_abbr": "NV",
@@ -8806,7 +8966,7 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 95,
       "area": "Carmel",
       "state": "Indiana",
       "state_abbr": "IN",
@@ -8877,7 +9037,86 @@
       }
     },
     {
-      "rank": 94,
+      "rank": 96,
+      "area": "Centennial Hills (NW Las Vegas)",
+      "state": "Nevada",
+      "state_abbr": "NV",
+      "metro": "las_vegas",
+      "coords": [
+        36.27,
+        -115.27
+      ],
+      "tier": "Tier 3 - Watch List",
+      "strategic_label": "Northwest family area - Arbor View and Shadow Ridge zones, ~20 min to Bishop Gorman",
+      "scores": {
+        "ai_tech_pm_market": 6.0,
+        "school_quality": 6.5,
+        "school_good_enough": 7.75,
+        "safety": 5.8,
+        "housing_affordability_2041": 7.5,
+        "rental_feasibility_2028": 7.0,
+        "state_tax_burden": 10.0,
+        "aacsb_university_proximity": 7.0,
+        "robotics_fitness_startup_fit": 6.5,
+        "hs_football_culture": 8.0,
+        "private_school_access": 8.0,
+        "sports_tech_ecosystem": 7.5
+      },
+      "budget_check": {
+        "price_2026": 549000,
+        "price_source": "$548,925 median (third-quarter 2026 closings)",
+        "proj_2041": 795116,
+        "property_tax_effective_pct": 0.55,
+        "property_tax_source": "Clark County ~0.5-0.6% effective (estimate)",
+        "insurance_state_avg_annual": 1744,
+        "budget_2041_planned": 922500,
+        "budget_2041_no_stepup": 709234,
+        "budget_2041_ai_leader": 1171779,
+        "headroom_planned": 127384,
+        "headroom_no_stepup": -85882,
+        "verdict": "fits planned path"
+      },
+      "private_school_option": {
+        "considered": true,
+        "basis": "Contingent on income at time of enrollment",
+        "search_radius_miles": 20,
+        "in_radius_options": [
+          {
+            "name": "Bishop Gorman High School",
+            "location": "5959 S Hualapai Way, Las Vegas",
+            "grades": "9-12",
+            "approx_distance_mi": 18,
+            "annual_tuition_usd": 20000,
+            "verified": false
+          }
+        ],
+        "out_of_radius_options": [],
+        "assessment": "Bishop Gorman (private Catholic, national football power, ~$20K+/yr, selective) anchors private options in the southwest valley; Faith Lutheran and The Meadows School are also nearby.",
+        "verified": false
+      },
+      "notes": "Northwest-valley family neighborhoods zoned largely to Arbor View and Shadow Ridge high schools, near Faith Lutheran and ~20 minutes from Bishop Gorman and Downtown Summerlin. Homes run ~$549K, projecting to ~$795K by 2041 - ~$127K under a ~$922K planned-path budget. 3BR rents run ~$2,300-$2,500. Nevada has no state income tax. Kendra Scott: Downtown Summerlin; Las Vegas - Fashion Show. Safety uses the Las Vegas Metro PD jurisdiction-wide rate (430 violent per 100K), which overstates these suburbs.",
+      "risks": [
+        "~20-minute drive to Bishop Gorman and Summerlin",
+        "Summer heat and water constraints"
+      ],
+      "weighted_total_out_of_100": 73.14,
+      "weighted_total_private_scenario": 73.44,
+      "weighted_total_career_max_scenario": 71.79,
+      "sources": [
+        "https://www.nevadarealestategroup.com/blog/best-suburbs-of-las-vegas-ranked-2026/",
+        "https://www.niche.com/k12/search/best-public-high-schools/c/clark-county-nv/"
+      ],
+      "safety_check": {
+        "violent_per_100k": 430,
+        "property_per_100k": 2623,
+        "data_year": 2024,
+        "basis": "proxy",
+        "note": "Las Vegas Metropolitan Police Department jurisdiction-wide figure (city + unincorporated Clark County) - overstates master-planned suburbs",
+        "source": "https://www.opencrime.us/data/city-index.json"
+      }
+    },
+    {
+      "rank": 97,
       "area": "Cheyenne",
       "state": "Wyoming",
       "state_abbr": "WY",
@@ -8949,7 +9188,7 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 98,
       "area": "McDonough / Locust Grove (Henry County)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -9021,7 +9260,7 @@
       }
     },
     {
-      "rank": 96,
+      "rank": 99,
       "area": "Novi",
       "state": "Michigan",
       "state_abbr": "MI",
@@ -9092,7 +9331,7 @@
       }
     },
     {
-      "rank": 97,
+      "rank": 100,
       "area": "Ocala",
       "state": "Florida",
       "state_abbr": "FL",
@@ -9163,7 +9402,7 @@
       }
     },
     {
-      "rank": 98,
+      "rank": 101,
       "area": "Lovejoy / Hampton (Clayton / Henry)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -9235,7 +9474,7 @@
       }
     },
     {
-      "rank": 99,
+      "rank": 102,
       "area": "Prosper",
       "state": "Texas",
       "state_abbr": "TX",
@@ -9328,7 +9567,7 @@
       }
     },
     {
-      "rank": 100,
+      "rank": 103,
       "area": "Gainesville / Flowery Branch (Hall County)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -9399,7 +9638,7 @@
       }
     },
     {
-      "rank": 101,
+      "rank": 104,
       "area": "Peachtree City / Fayetteville (Fayette County)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -9472,7 +9711,7 @@
       }
     },
     {
-      "rank": 102,
+      "rank": 105,
       "area": "Draper",
       "state": "Utah",
       "state_abbr": "UT",
@@ -9544,7 +9783,7 @@
       }
     },
     {
-      "rank": 103,
+      "rank": 106,
       "area": "Winter Garden / Horizon West",
       "state": "Florida",
       "state_abbr": "FL",
@@ -9616,7 +9855,7 @@
       }
     },
     {
-      "rank": 104,
+      "rank": 107,
       "area": "Rio Rancho",
       "state": "New Mexico",
       "state_abbr": "NM",
@@ -9688,7 +9927,7 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 108,
       "area": "Plainfield / Oswego",
       "state": "Illinois",
       "state_abbr": "IL",
@@ -9760,7 +9999,7 @@
       }
     },
     {
-      "rank": 106,
+      "rank": 109,
       "area": "Lucas (Lovejoy ISD)",
       "state": "Texas",
       "state_abbr": "TX",
@@ -9952,7 +10191,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 110,
       "area": "Boerne",
       "state": "Texas",
       "state_abbr": "TX",
@@ -10037,7 +10276,7 @@
       }
     },
     {
-      "rank": 108,
+      "rank": 111,
       "area": "Summerfield / Oak Ridge (NW Guilford)",
       "state": "North Carolina",
       "state_abbr": "NC",
@@ -10111,7 +10350,7 @@
       }
     },
     {
-      "rank": 109,
+      "rank": 112,
       "area": "Naperville",
       "state": "Illinois",
       "state_abbr": "IL",
@@ -10186,7 +10425,7 @@
       }
     },
     {
-      "rank": 110,
+      "rank": 113,
       "area": "Roswell",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -10286,7 +10525,7 @@
       }
     },
     {
-      "rank": 111,
+      "rank": 114,
       "area": "Meridian",
       "state": "Idaho",
       "state_abbr": "ID",
@@ -10358,7 +10597,7 @@
       }
     },
     {
-      "rank": 112,
+      "rank": 115,
       "area": "Dacula / Hamilton Mill (Gwinnett)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -10431,7 +10670,7 @@
       }
     },
     {
-      "rank": 113,
+      "rank": 116,
       "area": "Eden Prairie",
       "state": "Minnesota",
       "state_abbr": "MN",
@@ -10502,7 +10741,7 @@
       }
     },
     {
-      "rank": 114,
+      "rank": 117,
       "area": "Winter Park",
       "state": "Florida",
       "state_abbr": "FL",
@@ -10573,7 +10812,7 @@
       }
     },
     {
-      "rank": 115,
+      "rank": 118,
       "area": "Brookfield / Elm Grove",
       "state": "Wisconsin",
       "state_abbr": "WI",
@@ -10727,7 +10966,7 @@
         "FL insurance/wind; check flood zone near wetlands; fast appreciation (+10%) makes base-year sensitive"
       ],
       "tier": "Tier 4 - Backup Only",
-      "rank": 116,
+      "rank": 119,
       "weighted_total_out_of_100": 69.1,
       "weighted_total_private_scenario": 67.42,
       "weighted_total_career_max_scenario": 68.75,
@@ -10741,7 +10980,7 @@
       }
     },
     {
-      "rank": 117,
+      "rank": 120,
       "area": "Fairfax / Vienna (Fairfax County)",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -10815,7 +11054,7 @@
       }
     },
     {
-      "rank": 118,
+      "rank": 121,
       "area": "Thompson's Station",
       "state": "Tennessee",
       "state_abbr": "TN",
@@ -10895,7 +11134,89 @@
       }
     },
     {
-      "rank": 119,
+      "rank": 122,
+      "area": "Summerlin",
+      "state": "Nevada",
+      "state_abbr": "NV",
+      "metro": "las_vegas",
+      "coords": [
+        36.15,
+        -115.33
+      ],
+      "tier": "Tier 4 - Backup Only",
+      "strategic_label": "Las Vegas's premier master-planned community - Kendra Scott at Downtown Summerlin, top charters, ~5 min to Bishop Gorman",
+      "scores": {
+        "ai_tech_pm_market": 6.0,
+        "school_quality": 7.5,
+        "school_good_enough": 8.8,
+        "safety": 5.8,
+        "housing_affordability_2041": 5.0,
+        "rental_feasibility_2028": 5.5,
+        "state_tax_burden": 10.0,
+        "aacsb_university_proximity": 7.5,
+        "robotics_fitness_startup_fit": 6.5,
+        "hs_football_culture": 9.0,
+        "private_school_access": 9.0,
+        "sports_tech_ecosystem": 8.0
+      },
+      "budget_check": {
+        "price_2026": 690000,
+        "price_source": "Core-ZIP single-family median $650K-$731K (12 months to Aug-Sep 2026)",
+        "proj_2041": 999326,
+        "property_tax_effective_pct": 0.55,
+        "property_tax_source": "Clark County ~0.5-0.6% effective (estimate)",
+        "insurance_state_avg_annual": 1744,
+        "budget_2041_planned": 922500,
+        "budget_2041_no_stepup": 709234,
+        "budget_2041_ai_leader": 1171779,
+        "headroom_planned": -76826,
+        "headroom_no_stepup": -290092,
+        "verdict": "over planned-path budget"
+      },
+      "private_school_option": {
+        "considered": true,
+        "basis": "Contingent on income at time of enrollment",
+        "search_radius_miles": 20,
+        "in_radius_options": [
+          {
+            "name": "Bishop Gorman High School",
+            "location": "5959 S Hualapai Way, Las Vegas",
+            "grades": "9-12",
+            "approx_distance_mi": 5,
+            "annual_tuition_usd": 20000,
+            "verified": false
+          }
+        ],
+        "out_of_radius_options": [],
+        "assessment": "Bishop Gorman (private Catholic, national football power, ~$20K+/yr, selective) anchors private options in the southwest valley; Faith Lutheran and The Meadows School are also nearby.",
+        "verified": false
+      },
+      "notes": "Master-planned west-valley community with Downtown Summerlin (Kendra Scott), Red Rock Canyon, the Golden Knights' practice rink and top charter schools (Doral Academy Red Rock, Niche A), ~5-10 minutes from Bishop Gorman. Zoned public high schools include Palo Verde. Homes run ~$650K-$731K, projecting to ~$999K by 2041 - ~$77K over a ~$922K planned-path budget. 3BR rents run ~$2,800-$3,000. Nevada has no state income tax. Kendra Scott: Downtown Summerlin; Las Vegas - Fashion Show. Safety uses the Las Vegas Metro PD jurisdiction-wide rate (430 violent per 100K), which overstates these suburbs.",
+      "risks": [
+        "Over or near the top of the budget",
+        "Rent above the ceiling",
+        "Summer heat and water constraints",
+        "Clark County public schools vary - many families use charters"
+      ],
+      "weighted_total_out_of_100": 68.2,
+      "weighted_total_private_scenario": 68.44,
+      "weighted_total_career_max_scenario": 66.75,
+      "sources": [
+        "https://www.nevadarealestategroup.com/blog/summerlin-housing-market/",
+        "https://www.nevadarealestategroup.com/blog/las-vegas-vs-summerlin-where-to-buy-2026/",
+        "https://stacker.com/stories/nevada/las-vegas/best-high-schools-las-vegas-metro-area"
+      ],
+      "safety_check": {
+        "violent_per_100k": 430,
+        "property_per_100k": 2623,
+        "data_year": 2024,
+        "basis": "proxy",
+        "note": "Las Vegas Metropolitan Police Department jurisdiction-wide figure (city + unincorporated Clark County) - overstates master-planned suburbs",
+        "source": "https://www.opencrime.us/data/city-index.json"
+      }
+    },
+    {
+      "rank": 123,
       "area": "Franklin",
       "state": "Tennessee",
       "state_abbr": "TN",
@@ -11005,7 +11326,7 @@
       }
     },
     {
-      "rank": 120,
+      "rank": 124,
       "area": "Decatur (City Schools of Decatur)",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -11078,7 +11399,7 @@
       }
     },
     {
-      "rank": 121,
+      "rank": 125,
       "area": "Scottsdale",
       "state": "Arizona",
       "state_abbr": "AZ",
@@ -11151,7 +11472,7 @@
       }
     },
     {
-      "rank": 122,
+      "rank": 126,
       "area": "Essex / Essex Junction",
       "state": "Vermont",
       "state_abbr": "VT",
@@ -11224,7 +11545,7 @@
       }
     },
     {
-      "rank": 123,
+      "rank": 127,
       "area": "Germantown (Nashville)",
       "state": "Tennessee",
       "state_abbr": "TN",
@@ -11339,7 +11660,7 @@
       }
     },
     {
-      "rank": 124,
+      "rank": 128,
       "area": "Pittsford",
       "state": "New York",
       "state_abbr": "NY",
@@ -11412,7 +11733,7 @@
       }
     },
     {
-      "rank": 125,
+      "rank": 129,
       "area": "Waxhaw",
       "state": "North Carolina",
       "state_abbr": "NC",
@@ -11514,7 +11835,7 @@
       }
     },
     {
-      "rank": 126,
+      "rank": 130,
       "area": "Bothell / Mill Creek",
       "state": "Washington",
       "state_abbr": "WA",
@@ -11586,7 +11907,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 131,
       "area": "Highlands Ranch",
       "state": "Colorado",
       "state_abbr": "CO",
@@ -11658,7 +11979,7 @@
       }
     },
     {
-      "rank": 128,
+      "rank": 132,
       "area": "Charlottesville (Albemarle County)",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -11731,7 +12052,7 @@
       }
     },
     {
-      "rank": 129,
+      "rank": 133,
       "area": "Farragut",
       "state": "Tennessee",
       "state_abbr": "TN",
@@ -11834,7 +12155,7 @@
       }
     },
     {
-      "rank": 130,
+      "rank": 134,
       "area": "Elkhorn",
       "state": "Nebraska",
       "state_abbr": "NE",
@@ -11905,7 +12226,7 @@
       }
     },
     {
-      "rank": 131,
+      "rank": 135,
       "area": "West Hartford",
       "state": "Connecticut",
       "state_abbr": "CT",
@@ -11976,7 +12297,7 @@
       }
     },
     {
-      "rank": 132,
+      "rank": 136,
       "area": "Hockessin / Pike Creek",
       "state": "Delaware",
       "state_abbr": "DE",
@@ -12048,7 +12369,7 @@
       }
     },
     {
-      "rank": 133,
+      "rank": 137,
       "area": "Alamo Heights",
       "state": "Texas",
       "state_abbr": "TX",
@@ -12150,7 +12471,7 @@
       }
     },
     {
-      "rank": 134,
+      "rank": 138,
       "area": "Milton",
       "state": "Georgia",
       "state_abbr": "GA",
@@ -12221,7 +12542,7 @@
       }
     },
     {
-      "rank": 135,
+      "rank": 139,
       "area": "West Linn",
       "state": "Oregon",
       "state_abbr": "OR",
@@ -12293,7 +12614,7 @@
       }
     },
     {
-      "rank": 136,
+      "rank": 140,
       "area": "Natick",
       "state": "Massachusetts",
       "state_abbr": "MA",
@@ -12365,7 +12686,7 @@
       }
     },
     {
-      "rank": 137,
+      "rank": 141,
       "area": "Ellicott City / Columbia (Howard County)",
       "state": "Maryland",
       "state_abbr": "MD",
@@ -12436,7 +12757,7 @@
       }
     },
     {
-      "rank": 138,
+      "rank": 142,
       "area": "Hinsdale / Western Springs",
       "state": "Illinois",
       "state_abbr": "IL",
@@ -12508,7 +12829,7 @@
       }
     },
     {
-      "rank": 139,
+      "rank": 143,
       "area": "Bedford",
       "state": "New Hampshire",
       "state_abbr": "NH",
@@ -12581,7 +12902,7 @@
       }
     },
     {
-      "rank": 140,
+      "rank": 144,
       "area": "South Anchorage",
       "state": "Alaska",
       "state_abbr": "AK",
@@ -12654,7 +12975,7 @@
       }
     },
     {
-      "rank": 141,
+      "rank": 145,
       "area": "Leesburg / Ashburn",
       "state": "Virginia",
       "state_abbr": "VA",
@@ -12768,7 +13089,7 @@
       }
     },
     {
-      "rank": 142,
+      "rank": 146,
       "area": "South Burlington",
       "state": "Vermont",
       "state_abbr": "VT",
@@ -12842,7 +13163,7 @@
       }
     },
     {
-      "rank": 143,
+      "rank": 147,
       "area": "Bozeman",
       "state": "Montana",
       "state_abbr": "MT",
@@ -12915,7 +13236,7 @@
       }
     },
     {
-      "rank": 144,
+      "rank": 148,
       "area": "Shelburne / Williston",
       "state": "Vermont",
       "state_abbr": "VT",
@@ -12990,7 +13311,7 @@
       }
     },
     {
-      "rank": 145,
+      "rank": 149,
       "area": "Barrington",
       "state": "Rhode Island",
       "state_abbr": "RI",
@@ -13062,7 +13383,7 @@
       }
     },
     {
-      "rank": 146,
+      "rank": 150,
       "area": "Jersey City",
       "state": "New Jersey",
       "state_abbr": "NJ",
@@ -13172,7 +13493,7 @@
       }
     },
     {
-      "rank": 147,
+      "rank": 151,
       "area": "Irvine",
       "state": "California",
       "state_abbr": "CA",
@@ -13245,7 +13566,7 @@
       }
     },
     {
-      "rank": 148,
+      "rank": 152,
       "area": "Falmouth",
       "state": "Maine",
       "state_abbr": "ME",
@@ -13317,7 +13638,7 @@
       }
     },
     {
-      "rank": 149,
+      "rank": 153,
       "area": "Newport (Jersey City)",
       "state": "New Jersey",
       "state_abbr": "NJ",
@@ -13427,7 +13748,7 @@
       }
     },
     {
-      "rank": 150,
+      "rank": 154,
       "area": "Mililani",
       "state": "Hawaii",
       "state_abbr": "HI",
@@ -13586,15 +13907,16 @@
     "West Virginia": [
       "Morgantown"
     ],
+    "Nevada": [
+      "Mountain's Edge (SW Las Vegas)",
+      "Rhodes Ranch / Spring Valley"
+    ],
     "Virginia": [
       "Chesapeake / Virginia Beach (Hampton Roads)",
       "Roanoke (Roanoke County)"
     ],
     "Mississippi": [
       "Madison"
-    ],
-    "Nevada": [
-      "Henderson"
     ],
     "Indiana": [
       "Carmel"
@@ -13785,6 +14107,7 @@
       "Lawrence",
       "Morgantown",
       "Celina",
+      "Mountain's Edge (SW Las Vegas)",
       "Austin (City Proper)",
       "Chesapeake / Virginia Beach (Hampton Roads)",
       "Roanoke (Roanoke County)",
@@ -13800,6 +14123,7 @@
       "Waukee",
       "Greensboro (City)",
       "Gretna",
+      "Rhodes Ranch / Spring Valley",
       "Overland Park (Blue Valley)",
       "Palm Harbor / East Lake",
       "East Cobb (Marietta)",
@@ -13810,6 +14134,7 @@
       "Stone Oak (North San Antonio)",
       "Henderson",
       "Carmel",
+      "Centennial Hills (NW Las Vegas)",
       "Cheyenne",
       "McDonough / Locust Grove (Henry County)",
       "Novi",
@@ -13842,6 +14167,7 @@
       "Lake Nona",
       "Fairfax / Vienna (Fairfax County)",
       "Thompson's Station",
+      "Summerlin",
       "Franklin",
       "Decatur (City Schools of Decatur)",
       "Scottsdale",
@@ -14123,42 +14449,42 @@
           },
           {
             "area": "Greensboro (City)",
-            "rank": 79,
+            "rank": 80,
             "rental_feasibility_2028": 9.0,
             "school_quality": 6.0,
             "weighted_total_out_of_100": 74.74
           },
           {
             "area": "Cheyenne",
-            "rank": 94,
+            "rank": 97,
             "rental_feasibility_2028": 8.5,
             "school_quality": 6.5,
             "weighted_total_out_of_100": 72.94
           },
           {
             "area": "McDonough / Locust Grove (Henry County)",
-            "rank": 95,
+            "rank": 98,
             "rental_feasibility_2028": 8.0,
             "school_quality": 6.0,
             "weighted_total_out_of_100": 72.78
           },
           {
             "area": "Ocala",
-            "rank": 97,
+            "rank": 100,
             "rental_feasibility_2028": 8.5,
             "school_quality": 5.0,
             "weighted_total_out_of_100": 72.36
           },
           {
             "area": "Lovejoy / Hampton (Clayton / Henry)",
-            "rank": 98,
+            "rank": 101,
             "rental_feasibility_2028": 9.0,
             "school_quality": 4.5,
             "weighted_total_out_of_100": 72.28
           },
           {
             "area": "Rio Rancho",
-            "rank": 104,
+            "rank": 107,
             "rental_feasibility_2028": 8.0,
             "school_quality": 6.0,
             "weighted_total_out_of_100": 71.36
@@ -14171,7 +14497,7 @@
         "locations": [
           {
             "area": "Prosper",
-            "rank": 99,
+            "rank": 102,
             "school_quality": 9.0,
             "rental_feasibility_2028": 6.5,
             "housing_affordability_2041": 2.0,
@@ -14180,7 +14506,7 @@
           },
           {
             "area": "Lucas (Lovejoy ISD)",
-            "rank": 106,
+            "rank": 109,
             "school_quality": 9.5,
             "rental_feasibility_2028": 6.5,
             "housing_affordability_2041": 1.0,
@@ -14189,7 +14515,7 @@
           },
           {
             "area": "Milton",
-            "rank": 134,
+            "rank": 138,
             "school_quality": 9.0,
             "rental_feasibility_2028": 7.0,
             "housing_affordability_2041": 1.0,
@@ -14372,56 +14698,56 @@
           },
           {
             "area": "Chesapeake / Virginia Beach (Hampton Roads)",
-            "rank": 74,
+            "rank": 75,
             "rental_feasibility_2028": 8.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 75.22
           },
           {
             "area": "Roanoke (Roanoke County)",
-            "rank": 75,
+            "rank": 76,
             "rental_feasibility_2028": 8.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 75.18
           },
           {
             "area": "Waukee",
-            "rank": 78,
+            "rank": 79,
             "rental_feasibility_2028": 8.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 74.8
           },
           {
             "area": "Madison",
-            "rank": 89,
+            "rank": 91,
             "rental_feasibility_2028": 8.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 73.8
           },
           {
             "area": "Cumming (Forsyth County)",
-            "rank": 90,
+            "rank": 92,
             "rental_feasibility_2028": 7.5,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 73.72
           },
           {
             "area": "Stone Oak (North San Antonio)",
-            "rank": 91,
+            "rank": 93,
             "rental_feasibility_2028": 8.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 73.58
           },
           {
             "area": "Draper",
-            "rank": 102,
+            "rank": 105,
             "rental_feasibility_2028": 7.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 71.48
           },
           {
             "area": "Farragut",
-            "rank": 129,
+            "rank": 133,
             "rental_feasibility_2028": 8,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 65.98
@@ -14463,231 +14789,231 @@
           },
           {
             "area": "FishHawk Ranch (Lithia)",
-            "rank": 77,
+            "rank": 78,
             "rental_feasibility_2028": 6.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 74.8
           },
           {
             "area": "Palm Harbor / East Lake",
-            "rank": 83,
+            "rank": 85,
             "rental_feasibility_2028": 6.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 74.5
           },
           {
             "area": "Suwanee / Peachtree Corners",
-            "rank": 85,
+            "rank": 87,
             "rental_feasibility_2028": 6,
             "school_quality": 9,
             "weighted_total_out_of_100": 74.1
           },
           {
             "area": "Alpharetta / Johns Creek",
-            "rank": 88,
+            "rank": 90,
             "rental_feasibility_2028": 6,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 73.86
           },
           {
             "area": "Carmel",
-            "rank": 93,
+            "rank": 95,
             "rental_feasibility_2028": 6.5,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 73.44
           },
           {
             "area": "Novi",
-            "rank": 96,
+            "rank": 99,
             "rental_feasibility_2028": 6.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 72.78
           },
           {
             "area": "Peachtree City / Fayetteville (Fayette County)",
-            "rank": 101,
+            "rank": 104,
             "rental_feasibility_2028": 6.5,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 71.64
           },
           {
             "area": "Naperville",
-            "rank": 109,
+            "rank": 112,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 70.42
           },
           {
             "area": "Eden Prairie",
-            "rank": 113,
+            "rank": 116,
             "rental_feasibility_2028": 6.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 69.42
           },
           {
             "area": "Brookfield / Elm Grove",
-            "rank": 115,
+            "rank": 118,
             "rental_feasibility_2028": 6.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 69.24
           },
           {
             "area": "Lake Nona",
-            "rank": 116,
+            "rank": 119,
             "rental_feasibility_2028": 5.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 69.1
           },
           {
             "area": "Fairfax / Vienna (Fairfax County)",
-            "rank": 117,
+            "rank": 120,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 68.98
           },
           {
             "area": "Thompson's Station",
-            "rank": 118,
+            "rank": 121,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 68.56
           },
           {
             "area": "Franklin",
-            "rank": 119,
+            "rank": 123,
             "rental_feasibility_2028": 3.5,
             "school_quality": 9,
             "weighted_total_out_of_100": 68.06
           },
           {
             "area": "Decatur (City Schools of Decatur)",
-            "rank": 120,
+            "rank": 124,
             "rental_feasibility_2028": 3.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 67.68
           },
           {
             "area": "Scottsdale",
-            "rank": 121,
+            "rank": 125,
             "rental_feasibility_2028": 4.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 67.6
           },
           {
             "area": "Pittsford",
-            "rank": 124,
+            "rank": 128,
             "rental_feasibility_2028": 6.5,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 66.6
           },
           {
             "area": "Waxhaw",
-            "rank": 125,
+            "rank": 129,
             "rental_feasibility_2028": 6,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 66.5
           },
           {
             "area": "Bothell / Mill Creek",
-            "rank": 126,
+            "rank": 130,
             "rental_feasibility_2028": 4.0,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 66.42
           },
           {
             "area": "Charlottesville (Albemarle County)",
-            "rank": 128,
+            "rank": 132,
             "rental_feasibility_2028": 6.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 66.28
           },
           {
             "area": "West Hartford",
-            "rank": 131,
+            "rank": 135,
             "rental_feasibility_2028": 6.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 64.64
           },
           {
             "area": "Alamo Heights",
-            "rank": 133,
+            "rank": 137,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 64.5
           },
           {
             "area": "West Linn",
-            "rank": 135,
+            "rank": 139,
             "rental_feasibility_2028": 5.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 64.06
           },
           {
             "area": "Natick",
-            "rank": 136,
+            "rank": 140,
             "rental_feasibility_2028": 3.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 64.0
           },
           {
             "area": "Ellicott City / Columbia (Howard County)",
-            "rank": 137,
+            "rank": 141,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 63.96
           },
           {
             "area": "Hinsdale / Western Springs",
-            "rank": 138,
+            "rank": 142,
             "rental_feasibility_2028": 4.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 63.8
           },
           {
             "area": "Bedford",
-            "rank": 139,
+            "rank": 143,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 63.34
           },
           {
             "area": "Leesburg / Ashburn",
-            "rank": 141,
+            "rank": 145,
             "rental_feasibility_2028": 1,
             "school_quality": 9,
             "weighted_total_out_of_100": 61.64
           },
           {
             "area": "South Burlington",
-            "rank": 142,
+            "rank": 146,
             "rental_feasibility_2028": 6.0,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 60.8
           },
           {
             "area": "Shelburne / Williston",
-            "rank": 144,
+            "rank": 148,
             "rental_feasibility_2028": 5.5,
             "school_quality": 9.0,
             "weighted_total_out_of_100": 58.7
           },
           {
             "area": "Barrington",
-            "rank": 145,
+            "rank": 149,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 56.68
           },
           {
             "area": "Irvine",
-            "rank": 147,
+            "rank": 151,
             "rental_feasibility_2028": 1.5,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 55.58
           },
           {
             "area": "Falmouth",
-            "rank": 148,
+            "rank": 152,
             "rental_feasibility_2028": 5.0,
             "school_quality": 9.5,
             "weighted_total_out_of_100": 53.74
@@ -16246,17 +16572,17 @@
         },
         {
           "area": "Thompson's Station",
-          "rank": 118,
+          "rank": 121,
           "score": 68.56
         },
         {
           "area": "Franklin",
-          "rank": 119,
+          "rank": 123,
           "score": 68.06
         },
         {
           "area": "Germantown (Nashville)",
-          "rank": 123,
+          "rank": 127,
           "score": 67.3
         }
       ],
@@ -16467,7 +16793,7 @@
         },
         {
           "area": "Austin (City Proper)",
-          "rank": 73,
+          "rank": 74,
           "score": 75.34
         }
       ],
@@ -16660,17 +16986,17 @@
         },
         {
           "area": "Stone Oak (North San Antonio)",
-          "rank": 91,
+          "rank": 93,
           "score": 73.58
         },
         {
           "area": "Boerne",
-          "rank": 107,
+          "rank": 110,
           "score": 70.66
         },
         {
           "area": "Alamo Heights",
-          "rank": 133,
+          "rank": 137,
           "score": 64.5
         }
       ],
@@ -16824,7 +17150,7 @@
         },
         {
           "area": "Scottsdale",
-          "rank": 121,
+          "rank": 125,
           "score": 67.6
         }
       ],
@@ -16982,12 +17308,12 @@
         },
         {
           "area": "South Jordan / Herriman",
-          "rank": 86,
+          "rank": 88,
           "score": 73.98
         },
         {
           "area": "Draper",
-          "rank": 102,
+          "rank": 105,
           "score": 71.48
         }
       ],
@@ -17139,17 +17465,17 @@
         },
         {
           "area": "Plainfield / Oswego",
-          "rank": 105,
+          "rank": 108,
           "score": 71.22
         },
         {
           "area": "Naperville",
-          "rank": 109,
+          "rank": 112,
           "score": 70.42
         },
         {
           "area": "Hinsdale / Western Springs",
-          "rank": 138,
+          "rank": 142,
           "score": 63.8
         }
       ],
@@ -17582,12 +17908,12 @@
         },
         {
           "area": "Prosper",
-          "rank": 99,
+          "rank": 102,
           "score": 71.88
         },
         {
           "area": "Lucas (Lovejoy ISD)",
-          "rank": 106,
+          "rank": 109,
           "score": 70.7
         }
       ],
@@ -17799,7 +18125,7 @@
         },
         {
           "area": "Waxhaw",
-          "rank": 125,
+          "rank": 129,
           "score": 66.5
         }
       ],
@@ -17966,62 +18292,62 @@
         },
         {
           "area": "East Cobb (Marietta)",
-          "rank": 84,
+          "rank": 86,
           "score": 74.42
         },
         {
           "area": "Suwanee / Peachtree Corners",
-          "rank": 85,
+          "rank": 87,
           "score": 74.1
         },
         {
           "area": "Alpharetta / Johns Creek",
-          "rank": 88,
+          "rank": 90,
           "score": 73.86
         },
         {
           "area": "Cumming (Forsyth County)",
-          "rank": 90,
+          "rank": 92,
           "score": 73.72
         },
         {
           "area": "McDonough / Locust Grove (Henry County)",
-          "rank": 95,
+          "rank": 98,
           "score": 72.78
         },
         {
           "area": "Lovejoy / Hampton (Clayton / Henry)",
-          "rank": 98,
+          "rank": 101,
           "score": 72.28
         },
         {
           "area": "Gainesville / Flowery Branch (Hall County)",
-          "rank": 100,
+          "rank": 103,
           "score": 71.72
         },
         {
           "area": "Peachtree City / Fayetteville (Fayette County)",
-          "rank": 101,
+          "rank": 104,
           "score": 71.64
         },
         {
           "area": "Roswell",
-          "rank": 110,
+          "rank": 113,
           "score": 70.24
         },
         {
           "area": "Dacula / Hamilton Mill (Gwinnett)",
-          "rank": 112,
+          "rank": 115,
           "score": 69.5
         },
         {
           "area": "Decatur (City Schools of Decatur)",
-          "rank": 120,
+          "rank": 124,
           "score": 67.68
         },
         {
           "area": "Milton",
-          "rank": 134,
+          "rank": 138,
           "score": 64.18
         }
       ],
@@ -18321,17 +18647,17 @@
         },
         {
           "area": "Winter Garden / Horizon West",
-          "rank": 103,
+          "rank": 106,
           "score": 71.46
         },
         {
           "area": "Winter Park",
-          "rank": 114,
+          "rank": 117,
           "score": 69.28
         },
         {
           "area": "Lake Nona",
-          "rank": 116,
+          "rank": 119,
           "score": 69.1
         }
       ],
@@ -18482,12 +18808,12 @@
         },
         {
           "area": "FishHawk Ranch (Lithia)",
-          "rank": 77,
+          "rank": 78,
           "score": 74.8
         },
         {
           "area": "Palm Harbor / East Lake",
-          "rank": 83,
+          "rank": 85,
           "score": 74.5
         }
       ],
@@ -18782,7 +19108,7 @@
         },
         {
           "area": "Ocala",
-          "rank": 97,
+          "rank": 100,
           "score": 72.36
         }
       ],
@@ -19082,12 +19408,12 @@
       "locations": [
         {
           "area": "Greensboro (City)",
-          "rank": 79,
+          "rank": 80,
           "score": 74.74
         },
         {
           "area": "Summerfield / Oak Ridge (NW Guilford)",
-          "rank": 108,
+          "rank": 111,
           "score": 70.52
         }
       ],
@@ -19484,7 +19810,7 @@
         },
         {
           "area": "Overland Park (Blue Valley)",
-          "rank": 81,
+          "rank": 83,
           "score": 74.6
         }
       ],
@@ -19594,7 +19920,7 @@
         },
         {
           "area": "Waukee",
-          "rank": 78,
+          "rank": 79,
           "score": 74.8
         }
       ],
@@ -19825,7 +20151,7 @@
         },
         {
           "area": "Farragut",
-          "rank": 129,
+          "rank": 133,
           "score": 65.98
         }
       ],
@@ -20043,7 +20369,7 @@
       "locations": [
         {
           "area": "Auburn / Opelika",
-          "rank": 87,
+          "rank": 89,
           "score": 73.86
         }
       ],
@@ -20098,7 +20424,7 @@
       "locations": [
         {
           "area": "Glen Allen / Midlothian",
-          "rank": 82,
+          "rank": 84,
           "score": 74.6
         }
       ],
@@ -20194,12 +20520,12 @@
       "locations": [
         {
           "area": "Fairfax / Vienna (Fairfax County)",
-          "rank": 117,
+          "rank": 120,
           "score": 68.98
         },
         {
           "area": "Leesburg / Ashburn",
-          "rank": 141,
+          "rank": 145,
           "score": 61.64
         }
       ],
@@ -20333,17 +20659,17 @@
       "locations": [
         {
           "area": "Essex / Essex Junction",
-          "rank": 122,
+          "rank": 126,
           "score": 67.42
         },
         {
           "area": "South Burlington",
-          "rank": 142,
+          "rank": 146,
           "score": 60.8
         },
         {
           "area": "Shelburne / Williston",
-          "rank": 144,
+          "rank": 148,
           "score": 58.7
         }
       ],
@@ -20452,7 +20778,7 @@
       "locations": [
         {
           "area": "Irvine",
-          "rank": 147,
+          "rank": 151,
           "score": 55.58
         }
       ],
@@ -20567,7 +20893,7 @@
       "locations": [
         {
           "area": "Highlands Ranch",
-          "rank": 127,
+          "rank": 131,
           "score": 66.36
         }
       ],
@@ -20667,7 +20993,7 @@
       "locations": [
         {
           "area": "Bothell / Mill Creek",
-          "rank": 126,
+          "rank": 130,
           "score": 66.42
         }
       ],
@@ -20762,7 +21088,7 @@
       "locations": [
         {
           "area": "West Linn",
-          "rank": 135,
+          "rank": 139,
           "score": 64.06
         }
       ],
@@ -20872,9 +21198,29 @@
       "researched": true,
       "locations": [
         {
+          "area": "Mountain's Edge (SW Las Vegas)",
+          "rank": 73,
+          "score": 75.44
+        },
+        {
+          "area": "Rhodes Ranch / Spring Valley",
+          "rank": 82,
+          "score": 74.64
+        },
+        {
           "area": "Henderson",
-          "rank": 92,
+          "rank": 94,
           "score": 73.44
+        },
+        {
+          "area": "Centennial Hills (NW Las Vegas)",
+          "rank": 96,
+          "score": 73.14
+        },
+        {
+          "area": "Summerlin",
+          "rank": 122,
+          "score": 68.2
         }
       ],
       "representative": "Henderson",
@@ -20974,7 +21320,7 @@
       "locations": [
         {
           "area": "Meridian",
-          "rank": 111,
+          "rank": 114,
           "score": 70.18
         }
       ],
@@ -21052,7 +21398,7 @@
       "locations": [
         {
           "area": "Bozeman",
-          "rank": 143,
+          "rank": 147,
           "score": 59.68
         }
       ],
@@ -21125,7 +21471,7 @@
       "locations": [
         {
           "area": "Cheyenne",
-          "rank": 94,
+          "rank": 97,
           "score": 72.94
         }
       ],
@@ -21181,7 +21527,7 @@
       "locations": [
         {
           "area": "Eden Prairie",
-          "rank": 113,
+          "rank": 116,
           "score": 69.42
         }
       ],
@@ -21283,7 +21629,7 @@
       "locations": [
         {
           "area": "Brookfield / Elm Grove",
-          "rank": 115,
+          "rank": 118,
           "score": 69.24
         }
       ],
@@ -21371,7 +21717,7 @@
       "locations": [
         {
           "area": "Novi",
-          "rank": 96,
+          "rank": 99,
           "score": 72.78
         }
       ],
@@ -21465,7 +21811,7 @@
       "locations": [
         {
           "area": "Carmel",
-          "rank": 93,
+          "rank": 95,
           "score": 73.44
         }
       ],
@@ -21564,7 +21910,7 @@
         },
         {
           "area": "Chesterfield / Wildwood",
-          "rank": 76,
+          "rank": 77,
           "score": 74.88
         }
       ],
@@ -21661,12 +22007,12 @@
       "locations": [
         {
           "area": "Gretna",
-          "rank": 80,
+          "rank": 81,
           "score": 74.72
         },
         {
           "area": "Elkhorn",
-          "rank": 130,
+          "rank": 134,
           "score": 64.86
         }
       ],
@@ -21889,7 +22235,7 @@
       "locations": [
         {
           "area": "Pittsford",
-          "rank": 124,
+          "rank": 128,
           "score": 66.6
         }
       ],
@@ -21979,7 +22325,7 @@
       "locations": [
         {
           "area": "Natick",
-          "rank": 136,
+          "rank": 140,
           "score": 64.0
         }
       ],
@@ -22092,7 +22438,7 @@
       "locations": [
         {
           "area": "West Hartford",
-          "rank": 131,
+          "rank": 135,
           "score": 64.64
         }
       ],
@@ -22182,7 +22528,7 @@
       "locations": [
         {
           "area": "Barrington",
-          "rank": 145,
+          "rank": 149,
           "score": 56.68
         }
       ],
@@ -22257,7 +22603,7 @@
       "locations": [
         {
           "area": "Bedford",
-          "rank": 139,
+          "rank": 143,
           "score": 63.34
         }
       ],
@@ -22329,7 +22675,7 @@
       "locations": [
         {
           "area": "Falmouth",
-          "rank": 148,
+          "rank": 152,
           "score": 53.74
         }
       ],
@@ -22514,7 +22860,7 @@
       "locations": [
         {
           "area": "Ellicott City / Columbia (Howard County)",
-          "rank": 137,
+          "rank": 141,
           "score": 63.96
         }
       ],
@@ -23061,7 +23407,7 @@
       "locations": [
         {
           "area": "Hockessin / Pike Creek",
-          "rank": 132,
+          "rank": 136,
           "score": 64.54
         }
       ],
@@ -23324,7 +23670,7 @@
       "locations": [
         {
           "area": "Madison",
-          "rank": 89,
+          "rank": 91,
           "score": 73.8
         }
       ],
@@ -23630,7 +23976,7 @@
       "locations": [
         {
           "area": "Rio Rancho",
-          "rank": 104,
+          "rank": 107,
           "score": 71.36
         }
       ],
@@ -23707,7 +24053,7 @@
       "locations": [
         {
           "area": "South Anchorage",
-          "rank": 140,
+          "rank": 144,
           "score": 61.64
         }
       ],
@@ -23779,7 +24125,7 @@
       "locations": [
         {
           "area": "Mililani",
-          "rank": 150,
+          "rank": 154,
           "score": 46.5
         }
       ],
@@ -23852,7 +24198,7 @@
       "locations": [
         {
           "area": "Chesapeake / Virginia Beach (Hampton Roads)",
-          "rank": 74,
+          "rank": 75,
           "score": 75.22
         }
       ],
@@ -23931,7 +24277,7 @@
       "locations": [
         {
           "area": "Charlottesville (Albemarle County)",
-          "rank": 128,
+          "rank": 132,
           "score": 66.28
         }
       ],
@@ -23993,7 +24339,7 @@
       "locations": [
         {
           "area": "Roanoke (Roanoke County)",
-          "rank": 75,
+          "rank": 76,
           "score": 75.18
         }
       ],
@@ -24033,12 +24379,12 @@
       "locations": [
         {
           "area": "Jersey City",
-          "rank": 146,
+          "rank": 150,
           "score": 55.94
         },
         {
           "area": "Newport (Jersey City)",
-          "rank": 149,
+          "rank": 153,
           "score": 49.84
         }
       ],
