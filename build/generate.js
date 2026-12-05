@@ -138,7 +138,9 @@ function buildDashboard(data) {
   // Hero stats
   const stats = [
     [String(locations.length), `areas ranked across ${stateCount} states`],
-    plan.home_budget_2041_range
+    plan.home_budget_2032_range
+      ? [plan.home_budget_2032_range, `${plan.home_purchase_year || ''} home budget on the ~$125K AI Product Manager path (varies with property tax)`]
+      : plan.home_budget_2041_range
       ? [plan.home_budget_2041_range, `${plan.home_purchase_year || ''} home budget on the planned career path (varies with property tax)`]
       : [money(plan.estimated_home_budget_2041 || 0), `estimated long-term ${plan.home_purchase_year || ''} buying-power target`],
     [String(plan.rental_phase_year || ''), 'rental-phase feasibility horizon'],
@@ -884,6 +886,7 @@ ${metroCards}
   const oppNav = opportunities ? '      <a href="#opportunities">Opportunities</a>\n' : '';
   const mapView = buildMap(data, locations, matrixPayload.scenarios);
   const buyView = buildBuying(data, locations);
+  const applyView = buildApply(data, locations);
 
   // Decision tiers
   const tierOrder = [
@@ -935,7 +938,7 @@ ${heroStats}
     <div class="wrap nav-inner">
       <a href="#summary">Summary</a>
       <a href="#top5">Top 5</a>
-${mapView.nav}${buyView.nav}      <a href="#ranking">Full Ranking</a>
+${mapView.nav}${applyView.nav}${buyView.nav}      <a href="#ranking">Full Ranking</a>
       <a href="#categories">Category Winners</a>
       <a href="#states">State Picks</a>
       <a href="#nashville">Nashville Metro</a>
@@ -980,6 +983,7 @@ ${top5}
       </div>
     </section>
 ${mapView.section}
+${applyView.section}
 ${buyView.section}
 
     <section id="ranking">
@@ -1263,7 +1267,7 @@ function mapClient() {
     return Math.round(2 * R * Math.asin(Math.sqrt(h)));
   }
   var TAGS = [['ai_product', 'AI'], ['fintech', 'Fintech'], ['sports_tech', 'Sports'], ['consumer_retail', 'Consumer'], ['spouse_content', 'Content']];
-  var TIER_LABEL = { current: 'no step-up', stepup: 'planned step-up', leader: 'AI leader' };
+  var TIER_LABEL = { current: 'no step-up', stepup: 'AI PM (~$125K)', leader: 'AI leader' };
   var METRICS = {
     score: { label: 'Overall score', lo: 60, hi: 85, fmt: function (v) { return v.toFixed(1); } },
     school: { label: 'Schools', lo: 4, hi: 10, fmt: function (v) { return v.toFixed(1); } },
@@ -1334,7 +1338,7 @@ function mapClient() {
     markers[l.a] = mk;
   });
 
-  var state = { scen: D.scenarios[0].id, tier: 'stepup', year: D.inc.end, metric: 'score', min: 0, fits: false, st: '', tot: {}, rank: {} };
+  var state = { scen: D.scenarios[0].id, tier: 'stepup', year: D.inc.def || D.inc.end, metric: 'score', min: 0, fits: false, st: '', tot: {}, rank: {} };
 
   // Household income in a purchase year on each career path (the paths behind the stored 2041 budgets).
   function income(y, tier) {
@@ -1455,7 +1459,8 @@ function buildMap(data, locations, scenarios) {
   });
   const homeCoords = (data.project && data.project.home_base_coords) || located[0].coords;
   const plan = (data.project && data.project.planning_assumptions) || {};
-  const endYear = plan.home_purchase_year || 2041;
+  const endYear = 2041; // stored budgets are 2041 figures
+  const defYear = plan.home_purchase_year || endYear;
   // Budget per dollar of gross household income: 28% front-end on a 30-year loan, 20% down,
   // 6.5% rate, plus each location's property tax and insurance (insurance on 75% of price,
   // quoted on a $400K dwelling) - the same rule as the stored 2041 budgets.
@@ -1466,8 +1471,8 @@ function buildMap(data, locations, scenarios) {
     return 0.28 / 12 / (0.8 * pmt(0.065) + (tax + ins) / 12);
   };
   const payload = {
-    inc: { base: 2026, end: endYear, gregg: 73000, spouse: 32000, growth: 0.035, appr: 0.025,
-      step_year: 2030, step_pay: 120000, lead_year: 2033, lead_pay: 180000 },
+    inc: { base: 2026, end: endYear, def: defYear, gregg: 73000, spouse: 32000, growth: 0.035, appr: 0.025,
+      step_year: 2030, step_pay: 125000, lead_year: 2033, lead_pay: 180000 },
     home: { name: 'Spring Hill, TN', c: homeCoords },
     scenarios: scenarios.filter((s) => s.usable).map((s) => ({ id: s.id, label: s.label, weights: s.weights })),
     locs: located.map((l) => {
@@ -1503,8 +1508,8 @@ ${leaflet.css}
       <div class="card map-card">
         <div class="map-controls">
           <label>Scenario <select id="map-scen">${scenOpts}</select></label>
-          <label>Buy in <select id="map-year"><option value="2030">2030</option><option value="2032">2032</option><option value="2035">2035</option><option value="${endYear}" selected>${endYear} (plan)</option></select></label>
-          <label>Career tier <select id="map-tier"><option value="current">Current (no step-up)</option><option value="stepup" selected>Planned step-up</option><option value="leader">AI leader</option></select></label>
+          <label>Buy in <select id="map-year"><option value="2030">2030</option><option value="2031">2031</option><option value="2032"${defYear === 2032 ? ' selected' : ''}>2032 (plan)</option><option value="2033">2033</option><option value="2035">2035</option><option value="${endYear}"${defYear === endYear ? ' selected' : ''}>${endYear} (long range)</option></select></label>
+          <label>Career tier <select id="map-tier"><option value="current">Current (no step-up)</option><option value="stepup" selected>AI PM ~$125K (plan)</option><option value="leader">AI leader</option></select></label>
           <label>Color by <select id="map-metric"><option value="score">Overall score</option><option value="school">Schools</option><option value="housing">Budget headroom</option><option value="rent">Rental feasibility</option><option value="tax">State tax</option><option value="safety">Safety</option></select></label>
           <label>State <select id="map-state"><option value="">All states</option>${stateOpts}</select></label>
           <label class="map-range">Min score <span id="map-min-val">any</span><input id="map-min" type="range" min="0" max="85" step="1" value="0" /></label>
@@ -1576,7 +1581,7 @@ function buyClient() {
   function income(y, path) {
     var I = D.inc, n = y - I.base, g;
     if (path === 'current' || y < I.step_year) g = I.gregg * Math.pow(1 + I.growth, n);
-    else g = I.step_pay * Math.pow(1 + I.growth, y - I.step_year);
+    else g = ((I.pays && I.pays[path]) || I.step_pay) * Math.pow(1 + I.growth, y - I.step_year);
     return g + I.spouse * Math.pow(1 + I.growth, n);
   }
   function calc(l, y, opt, path) {
@@ -1626,7 +1631,7 @@ function buildBuying(data, locations) {
   if (!C || !F) return { section: '', nav: '', script: '' };
   const by = F.by_state || {};
   const payload = {
-    inc: { base: 2026, gregg: 73000, spouse: 32000, growth: 0.035, appr: 0.025, step_year: 2030, step_pay: 120000 },
+    inc: { base: 2026, gregg: 73000, spouse: 32000, growth: 0.035, appr: 0.025, step_year: 2030, step_pay: 125000, pays: { pm110: 110000, stepup: 125000, pm140: 140000 } },
     cash: { base_closing_pct: C.base_closing_pct, state_add: C.state_closing_add_pct || {}, reserves_months: C.reserves_months, rate: C.rate, options: C.options },
     programs: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, { limit: v.income_limit_3plus, cap: v.price_cap || null }])),
     locs: locations.map((l) => {
@@ -1658,7 +1663,7 @@ function buildBuying(data, locations) {
         <div class="map-controls">
           <label>Buy in <select id="buy-year"><option value="2030">2030</option><option value="2031">2031</option><option value="2032" selected>2032</option><option value="2033">2033</option><option value="2035">2035</option></select></label>
           <label>Loan <select id="buy-opt">${optOpts}</select></label>
-          <label>Career path <select id="buy-path"><option value="current">Current (no promotion)</option><option value="stepup" selected>Planned step-up (~$120K by 2030)</option></select></label>
+          <label>Career path <select id="buy-path"><option value="current">Current (no promotion)</option><option value="pm110">AI PM $110K (low)</option><option value="stepup" selected>AI PM $125K (plan)</option><option value="pm140">AI PM $140K (high)</option></select></label>
           <label>Show <select id="buy-show"><option value="10">Top 10</option><option value="25" selected>Top 25</option><option value="50">Top 50</option><option value="all">All</option></select></label>
         </div>
         <p class="ptier-help" id="buy-sum"></p>
@@ -1681,4 +1686,39 @@ ${stateCards}
   const json = JSON.stringify(payload).replace(/</g, '\\u003c');
   const script = '<script id="buy-data" type="application/json">' + json + '</' + 'script>\n<script>\n(' + buyClient.toString() + ')();\n</' + 'script>';
   return { section, nav: '      <a href="#buying">First Home</a>\n', script };
+}
+
+function buildApply(data, locations) {
+  const metros = new Map((data.metros || []).map((m) => [m.id, m]));
+  const cp = ((data.project || {}).planning_assumptions || {}).career_plan || {};
+  const top = locations.slice(0, 20);
+  if (!top.length) return { section: '', nav: '' };
+  const rows = top
+    .map((l) => {
+      const m = metros.get(l.metro) || {};
+      const cos = (m.companies || []).filter((c) => (c.goal_tags || []).includes('ai_product')).slice(0, 4);
+      const list = cos.length
+        ? cos.map((c) => (c.source ? `<a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name))).join(', ')
+        : '<span class="buy-na">no AI/product employers researched yet</span>';
+      const b = l.budget_check || {};
+      const room = typeof b.headroom_2032_planned === 'number' ? b.headroom_2032_planned : null;
+      const roomTxt = room === null ? '' : `<span class="${room >= 0 ? 'buy-ok' : 'buy-no'}">${room >= 0 ? '+' : '-'}$${Math.round(Math.abs(room) / 1000)}K</span>`;
+      return `<tr><td>#${l.rank}</td><td>${esc(l.area)}, ${esc(l.state_abbr)}</td><td>${esc(m.label || l.metro || '')}</td><td>${list}</td><td>${roomTxt}</td></tr>`;
+    })
+    .join('\n');
+  const section = `
+    <section id="apply">
+      <div class="section-title">
+        <h2>Where to apply: your top 20</h2>
+        <p>${esc(cp.summary || 'The top 20 locations and the AI / product employers in each metro.')} The full ranking of every location continues below.</p>
+      </div>
+      <div class="card"><div class="table-wrap"><table class="buy-table">
+        <thead><tr><th>Rank</th><th>Location</th><th>Metro</th><th>AI / product employers to target</th><th>2032 budget room</th></tr></thead>
+        <tbody>
+${rows}
+        </tbody>
+      </table></div>
+      <p class="map-note">2032 budget room uses the ~$125K AI Product Manager plan (range $110K-$140K), 28% of gross income, 20% down and 6.5%. Employers come from each metro card in Opportunities.</p></div>
+    </section>`;
+  return { section, nav: '      <a href="#apply">Where to Apply</a>\n' };
 }
