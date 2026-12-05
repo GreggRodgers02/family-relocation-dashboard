@@ -1026,105 +1026,6 @@
     },
     {
       "rank": 2,
-      "area": "Plano",
-      "state": "Texas",
-      "state_abbr": "TX",
-      "metro": "dfw",
-      "coords": [
-        33.0198,
-        -96.6989
-      ],
-      "tier": "Tier 2 - Strong Trade-Off",
-      "strategic_label": "DFW corporate core and best AACSB density - just over the 2041 budget",
-      "scores": {
-        "ai_tech_pm_market": 9.5,
-        "school_quality": 9.0,
-        "school_good_enough": 9.7,
-        "safety": 8.4,
-        "housing_affordability_2041": 5.0,
-        "rental_feasibility_2028": 6.0,
-        "state_tax_burden": 10.0,
-        "aacsb_university_proximity": 9.5,
-        "robotics_fitness_startup_fit": 8.0,
-        "hs_football_culture": 9.5,
-        "private_school_access": 9.0,
-        "sports_tech_ecosystem": 9.0
-      },
-      "budget_check": {
-        "price_2026": 530000,
-        "price_source": "median",
-        "proj_2041": 767598,
-        "property_tax_effective_pct": 1.66,
-        "property_tax_source": "Collin Co. 1.66%",
-        "insurance_state_avg_annual": 4915,
-        "budget_2041_planned": 764330,
-        "budget_2041_no_stepup": 569463,
-        "budget_2041_ai_leader": 940853,
-        "headroom_planned": -3268,
-        "headroom_no_stepup": -198135,
-        "verdict": "over planned-path budget",
-        "price_2032": 614638,
-        "budget_2032_planned": 560812,
-        "headroom_2032_planned": -53825,
-        "verdict_2032": "over a 2032 purchase budget"
-      },
-      "private_school_option": {
-        "considered": true,
-        "basis": "Contingent on income at time of enrollment",
-        "search_radius_miles": 20,
-        "in_radius_options": [
-          {
-            "name": "Prestonwood Christian Academy",
-            "location": "Plano, TX",
-            "grades": "PK-12",
-            "approx_distance_mi": 4,
-            "annual_tuition_usd": 28303,
-            "enrollment": 1727,
-            "niche_grade": "A",
-            "football_program": true,
-            "verified": false
-          },
-          {
-            "name": "John Paul II High School",
-            "location": "Plano, TX",
-            "grades": "9-12",
-            "approx_distance_mi": 5,
-            "football_program": true,
-            "verified": false
-          },
-          {
-            "name": "Coram Deo Academy of Collin County",
-            "location": "Plano, TX",
-            "approx_distance_mi": 6,
-            "notes": "Classical Christian.",
-            "verified": false
-          }
-        ],
-        "out_of_radius_options": [],
-        "assessment": "Deep and established: Prestonwood is one of the largest college-prep programs in Texas, with Catholic and classical options alongside it.",
-        "verified": false
-      },
-      "notes": "The DFW corporate core and the strongest AACSB density in the metro: UT Dallas (Jindal) is ~10 mi, SMU (Cox) ~20 mi, with UNT and Texas Woman's inside ~35 mi - four to five AACSB institutions in radius, the best teaching optionality of any Texas entry. Plano ISD is #34 in Texas and long-established, producing multiple National Merit Scholars annually. The binding constraint is money: median home is $530K (three months ending June 2026, down 1.5% YoY), projecting to about $768K by 2041 - roughly ~$3K over a ~$764K planned-path budget (2041) once Collin County's 1.66% property tax is counted. 3BR townhome rent sits near the $2,600 ceiling. Buying in 2032 on the ~$125K AI PM path: ~$54K over a ~$561K budget.",
-      "risks": [
-        "A $530K median projects ~$27K over the ~$741K planned-path budget; only the AI-leader tier (~$941K) buys a Plano house comfortably",
-        "Rental phase sits at or just above the $2,600 primary ceiling before 2028 escalation",
-        "Plano ISD is excellent but measurably behind Frisco ISD on school-level scores (85% of Frisco schools scored 90+, nearly double Plano's share)",
-        "Established, largely built-out suburb - less new BTR townhome product than McKinney or Prosper"
-      ],
-      "weighted_total_out_of_100": 83.06,
-      "weighted_total_private_scenario": 82.22,
-      "weighted_total_career_max_scenario": 80.61,
-      "safety_check": {
-        "violent_per_100k": 152,
-        "property_per_100k": 1466,
-        "data_year": 2024,
-        "basis": "direct",
-        "note": "FBI 2024 data for Plano",
-        "source": "https://www.opencrime.us/data/city-index.json"
-      }
-    },
-    {
-      "rank": 3,
       "area": "Concord / Northwest Cabarrus",
       "state": "North Carolina",
       "state_abbr": "NC",
@@ -1312,6 +1213,110 @@
         "note": "FBI 2024 data for Concord",
         "source": "https://www.opencrime.us/data/city-index.json"
       }
+    },
+    {
+      "rank": 3,
+      "area": "Plano",
+      "state": "Texas",
+      "state_abbr": "TX",
+      "metro": "dfw",
+      "coords": [
+        33.0198,
+        -96.6989
+      ],
+      "tier": "Tier 2 - Strong Trade-Off",
+      "strategic_label": "DFW corporate core and best AACSB density - just over the 2041 budget",
+      "scores": {
+        "ai_tech_pm_market": 9.5,
+        "school_quality": 9.0,
+        "school_good_enough": 9.7,
+        "safety": 8.4,
+        "housing_affordability_2041": 5.0,
+        "rental_feasibility_2028": 6.0,
+        "state_tax_burden": 10.0,
+        "aacsb_university_proximity": 9.5,
+        "robotics_fitness_startup_fit": 8.0,
+        "hs_football_culture": 6.5,
+        "private_school_access": 9.0,
+        "sports_tech_ecosystem": 9.0
+      },
+      "budget_check": {
+        "price_2026": 530000,
+        "price_source": "median",
+        "proj_2041": 767598,
+        "property_tax_effective_pct": 1.66,
+        "property_tax_source": "Collin Co. 1.66%",
+        "insurance_state_avg_annual": 4915,
+        "budget_2041_planned": 764330,
+        "budget_2041_no_stepup": 569463,
+        "budget_2041_ai_leader": 940853,
+        "headroom_planned": -3268,
+        "headroom_no_stepup": -198135,
+        "verdict": "over planned-path budget",
+        "price_2032": 614638,
+        "budget_2032_planned": 560812,
+        "headroom_2032_planned": -53825,
+        "verdict_2032": "over a 2032 purchase budget"
+      },
+      "private_school_option": {
+        "considered": true,
+        "basis": "Contingent on income at time of enrollment",
+        "search_radius_miles": 20,
+        "in_radius_options": [
+          {
+            "name": "Prestonwood Christian Academy",
+            "location": "Plano, TX",
+            "grades": "PK-12",
+            "approx_distance_mi": 4,
+            "annual_tuition_usd": 28303,
+            "enrollment": 1727,
+            "niche_grade": "A",
+            "football_program": true,
+            "verified": false
+          },
+          {
+            "name": "John Paul II High School",
+            "location": "Plano, TX",
+            "grades": "9-12",
+            "approx_distance_mi": 5,
+            "football_program": true,
+            "verified": false
+          },
+          {
+            "name": "Coram Deo Academy of Collin County",
+            "location": "Plano, TX",
+            "approx_distance_mi": 6,
+            "notes": "Classical Christian.",
+            "verified": false
+          }
+        ],
+        "out_of_radius_options": [],
+        "assessment": "Deep and established: Prestonwood is one of the largest college-prep programs in Texas, with Catholic and classical options alongside it.",
+        "verified": false
+      },
+      "notes": "The DFW corporate core and the strongest AACSB density in the metro: UT Dallas (Jindal) is ~10 mi, SMU (Cox) ~20 mi, with UNT and Texas Woman's inside ~35 mi - four to five AACSB institutions in radius, the best teaching optionality of any Texas entry. Plano ISD is #34 in Texas and long-established, producing multiple National Merit Scholars annually. The binding constraint is money: median home is $530K (three months ending June 2026, down 1.5% YoY), projecting to about $768K by 2041 - roughly ~$3K over a ~$764K planned-path budget (2041) once Collin County's 1.66% property tax is counted. 3BR townhome rent sits near the $2,600 ceiling. Buying in 2032 on the ~$125K AI PM path: ~$54K over a ~$561K budget.",
+      "risks": [
+        "A $530K median projects ~$27K over the ~$741K planned-path budget; only the AI-leader tier (~$941K) buys a Plano house comfortably",
+        "Rental phase sits at or just above the $2,600 primary ceiling before 2028 escalation",
+        "Plano ISD is excellent but measurably behind Frisco ISD on school-level scores (85% of Frisco schools scored 90+, nearly double Plano's share)",
+        "Established, largely built-out suburb - less new BTR townhome product than McKinney or Prosper",
+        "Football results have lagged its reputation: Plano Senior went 2-8, 4-7, 2-8, 5-5 and 6-5 from 2021-2025; Plano East finished 2-8 in 2025; Plano West broke a 2015-2019 playoff drought in 2020. Allen, Prosper, McKinney and Celina are the stronger nearby programs."
+      ],
+      "weighted_total_out_of_100": 82.46,
+      "weighted_total_private_scenario": 81.62,
+      "weighted_total_career_max_scenario": 80.01,
+      "safety_check": {
+        "violent_per_100k": 152,
+        "property_per_100k": 1466,
+        "data_year": 2024,
+        "basis": "direct",
+        "note": "FBI 2024 data for Plano",
+        "source": "https://www.opencrime.us/data/city-index.json"
+      },
+      "sources": [
+        "https://www.texasfootball.com/team/plano-wildcats",
+        "https://www.texasfootball.com/team/plano-east-panthers"
+      ]
     },
     {
       "rank": 4,
@@ -15175,7 +15180,7 @@
           },
           {
             "area": "Concord / Northwest Cabarrus",
-            "rank": 3,
+            "rank": 2,
             "rental_feasibility_2028": 8.5,
             "school_quality": 8.5,
             "weighted_total_out_of_100": 82.86
@@ -15399,10 +15404,10 @@
         "locations": [
           {
             "area": "Plano",
-            "rank": 2,
+            "rank": 3,
             "rental_feasibility_2028": 6.0,
             "school_quality": 9.0,
-            "weighted_total_out_of_100": 83.06
+            "weighted_total_out_of_100": 82.46
           },
           {
             "area": "Allen",
@@ -18511,8 +18516,8 @@
       "locations": [
         {
           "area": "Plano",
-          "rank": 2,
-          "score": 83.06
+          "rank": 3,
+          "score": 82.46
         },
         {
           "area": "McKinney",
@@ -18753,7 +18758,7 @@
       "locations": [
         {
           "area": "Concord / Northwest Cabarrus",
-          "rank": 3,
+          "rank": 2,
           "score": 82.86
         },
         {
