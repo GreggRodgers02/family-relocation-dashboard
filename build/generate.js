@@ -1350,7 +1350,7 @@ function mapClient() {
   }
   // The stored budgets are used as-is for the end year so the map matches the ranking exactly.
   function budget(l) { return state.year === D.inc.end ? l.b[state.tier] : income(state.year, state.tier) * l.k; }
-  function priceAt(l) { return state.year === D.inc.end ? l.p41 : l.price * Math.pow(1 + D.inc.appr, state.year - D.inc.base); }
+  function priceAt(l) { return state.year === D.inc.end ? l.p41 : (l.pf && l.pf[state.year]) || l.price * Math.pow(1 + D.inc.appr, state.year - D.inc.base); }
   function headroom(l) { var b = budget(l); return (b - priceAt(l)) / b; }
   function fits(l) { return priceAt(l) <= budget(l); }
   function metricValue(l) {
@@ -1485,6 +1485,7 @@ function buildMap(data, locations, scenarios) {
         s: l.scores || {},
         lbl: l.strategic_label || '',
         price: b.price_2026,
+        pf: (b.price_forecast && b.price_forecast.path_base) || null,
         p41: b.proj_2041,
         b: { current: b.budget_2041_no_stepup, stepup: b.budget_2041_planned, leader: b.budget_2041_ai_leader },
         k: budgetFactor(b),
@@ -1585,7 +1586,7 @@ function buyClient() {
     return g + I.spouse * Math.pow(1 + I.growth, n);
   }
   function calc(l, y, opt, path) {
-    var C = D.cash, price = l.price * Math.pow(1 + D.inc.appr, y - D.inc.base);
+    var C = D.cash, price = (l.pf && l.pf[y]) || l.price * Math.pow(1 + D.inc.appr, y - D.inc.base);
     var down = price * opt.down, loan = (price - down) * (1 + (opt.upfront_mi || 0));
     var pay = loan * pmt(C.rate) + price * l.tax / 12 + (l.ins / 400000 * 0.75 * price) / 12 + loan * opt.mi_annual / 12;
     var closing = price * (C.base_closing_pct + (C.state_add[l.st] || 0)), reserves = pay * C.reserves_months;
@@ -1636,7 +1637,7 @@ function buildBuying(data, locations) {
     programs: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, { limit: v.income_limit_3plus, cap: v.price_cap || null }])),
     locs: locations.map((l) => {
       const b = l.budget_check || {};
-      return { rank: l.rank, area: l.area, st: l.state_abbr, price: b.price_2026, tax: (b.property_tax_effective_pct || 0) / 100, ins: b.insurance_state_avg_annual || 0 };
+      return { rank: l.rank, area: l.area, st: l.state_abbr, price: b.price_2026, pf: (b.price_forecast && b.price_forecast.path_base) || null, tax: (b.property_tax_effective_pct || 0) / 100, ins: b.insurance_state_avg_annual || 0 };
     }),
   };
   const optOpts = C.options.map((o) => `<option value="${esc(o.id)}">${esc(o.label)}</option>`).join('');
@@ -1703,7 +1704,9 @@ function buildApply(data, locations) {
       const b = l.budget_check || {};
       const room = typeof b.headroom_2032_planned === 'number' ? b.headroom_2032_planned : null;
       const roomTxt = room === null ? '' : `<span class="${room >= 0 ? 'buy-ok' : 'buy-no'}">${room >= 0 ? '+' : '-'}$${Math.round(Math.abs(room) / 1000)}K</span>`;
-      return `<tr><td>#${l.rank}</td><td>${esc(l.area)}, ${esc(l.state_abbr)}</td><td>${esc(m.label || l.metro || '')}</td><td>${list}</td><td>${roomTxt}</td></tr>`;
+      const f = b.price_forecast;
+      const outTxt = f ? `${f.forecast_2027_pct > 0 ? '+' : ''}${esc(f.forecast_2027_pct)}% in 2027, ${esc(f.correction_risk)} risk<br><span class="buy-na">2032: $${Math.round(f.price_2032_low / 1000)}K-$${Math.round(f.price_2032_high / 1000)}K</span>` : '';
+      return `<tr><td>#${l.rank}</td><td>${esc(l.area)}, ${esc(l.state_abbr)}</td><td>${esc(m.label || l.metro || '')}</td><td>${list}</td><td>${roomTxt}</td><td>${outTxt}</td></tr>`;
     })
     .join('\n');
   const section = `
@@ -1713,12 +1716,12 @@ function buildApply(data, locations) {
         <p>${esc(cp.summary || 'The top 20 locations and the AI / product employers in each metro.')} The full ranking of every location continues below.</p>
       </div>
       <div class="card"><div class="table-wrap"><table class="buy-table">
-        <thead><tr><th>Rank</th><th>Location</th><th>Metro</th><th>AI / product employers to target</th><th>2032 budget room</th></tr></thead>
+        <thead><tr><th>Rank</th><th>Location</th><th>Metro</th><th>AI / product employers to target</th><th>2032 budget room</th><th>Price outlook</th></tr></thead>
         <tbody>
 ${rows}
         </tbody>
       </table></div>
-      <p class="map-note">2032 budget room uses the ~$125K AI Product Manager plan (range $110K-$140K), 28% of gross income, 20% down and 6.5%. Employers come from each metro card in Opportunities.</p></div>
+      <p class="map-note">2032 budget room uses the ~$125K AI Product Manager plan (range $110K-$140K), 28% of gross income, 20% down and 6.5%. Employers come from each metro card in Opportunities. Price outlook: Dec 2026 metro forecasts (Realtor.com, Zillow) for 2027, regional growth after that, and a 2032 range from a correction case to a faster-growth case.</p></div>
     </section>`;
   return { section, nav: '      <a href="#apply">Where to Apply</a>\n' };
 }
